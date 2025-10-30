@@ -1,0 +1,1 @@
+E:\Trevecca\Python\Apps\Accounts\Account_Creation\Non_Employee\.venv\Scripts\python.exe E:\Trevecca\Python\Apps\Accounts\Account_Creation\Non_Employee
